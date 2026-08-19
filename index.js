@@ -1,0 +1,16 @@
+// Start with intilaizing Backend Project command : npm init -y 
+// To Install a Framework : npm i express
+// Require Express, Create App instance, Listen app to Run server
+// const express = require('express');
+// const app = express();
+// app.listen(3000, ()=>{
+//     console.log('Server is Running on Port 3000')
+// });
+
+// app.get('/',(req,res)=>{
+//     res.send("Hello From Server")
+// });
+
+// app.get('/about',(req,res)=>{
+//     res.send("About From Server")
+// })
