@@ -14,3 +14,10 @@
 // app.get('/about',(req,res)=>{
 //     res.send("About From Server")
 // })
+
+// To Run Server
+// const app = require("./src/app");
+
+// app.listen(3000,()=>{
+//     console.log('Server is Running on port 3000')
+// })  
