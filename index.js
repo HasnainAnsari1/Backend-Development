@@ -17,6 +17,12 @@
 
 // To Run Server
 // const app = require("./src/app");
+// const connectDB = require("./src/config/db");
+// const dns = require('dns'); // add custom dns because of IP Address issue
+// dns.setServers(["1.1.1.1","8.8.8.8"]);
+
+
+// connectDB();
 
 // app.listen(3000,()=>{
 //     console.log('Server is Running on port 3000')

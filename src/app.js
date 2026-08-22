@@ -1,7 +1,9 @@
 // App.js file for Run Server
 // We create server in App.js file and run on Main idex.js file
+// require('dotenv').config();
 // const express = require("express");
 // const app = express();
+// const NoteRoutes = require('./routes/notesRoute')
 // app.use(express.json()); // To read Body data
 // Today We create Rest APis
 // We will Create Notes Task By using CRUD opterations
@@ -45,6 +47,10 @@
 //         message:"Udpate Succesfully"
 //     })
 // });
+
+// No we are using MongoDb to Store data instead of an local Array
+//Here We define endpoint 
+// app.use('/api/notes' , NoteRoutes);
 
 
 // module.exports = app
