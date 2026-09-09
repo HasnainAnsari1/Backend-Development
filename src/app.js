@@ -5,6 +5,7 @@ const express = require("express");
 const app = express();
 const cookieparser = require('cookie-parser');
 const NoteRoutes = require('./routes/notesRoute')
+const errorHandler = require('./middlewares/errorMiddleware');
 app.use(express.json()); // To read Body data
 app.use(cookieparser());
 // Today We create Rest APis
@@ -53,6 +54,6 @@ app.use(cookieparser());
 // No we are using MongoDb to Store data instead of an local Array
 //Here We define endpoint 
 app.use('/api/notes' , NoteRoutes);
-
+app.use(errorHandler);
 
 module.exports = app

@@ -1,5 +1,6 @@
 const Note = require('../models/notesModel')
 const jwt = require('jsonwebtoken');
+const asyncHandler = require('../utils/asyncHandler');
 const addNote = async (req,res)=>{
 
     const token = req.cookies.token;
@@ -26,12 +27,8 @@ const addNote = async (req,res)=>{
     }
 }
 
-const getNote = async (req,res)=>{
-    try {
+const getNote = asyncHandler(async (req,res)=>{
       const allNOtes = await Note.find();
       res.status(200).json(allNOtes);
-    } catch (error) {
-        res.status(500).json({message: error.message})
-    }
-}
+})
 module.exports = {addNote,getNote}
