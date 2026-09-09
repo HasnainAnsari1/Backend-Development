@@ -8,8 +8,7 @@ const userSchema = new mongoose.Schema({
         unique: true,
     },
     password:{
-        type:Schema.Types.Union,
-        of:[String,Number],
+        type:[String,Number],
         required:true
     }
 })
